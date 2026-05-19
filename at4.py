@@ -1,12 +1,7 @@
-num =  int(input("informe quantos termos você quer: "))
-
-sequencia = []
-
-a = 0
-b = 1
-
-for c in range(num):
-  sequencia.append(a+b)
-  b+=(b+b)
-
-print(sequencia)
+n = int(input("Digite quantos valores da sequência de Fibonacci você quer: "))
+serie = []
+a, b = 0, 1
+for c in range(n):
+  serie.append(a)
+  a, b = b, a + b
+print(*serie)
